@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "mahjong.Main",
+            "projectName": "JavaSample_52adb469"
+        },
+        {
+            "type": "java",
+            "name": "MahjongYaku - Main",
+            "request": "launch",
+            "mainClass": "mahjong.Main",
+            "projectName": "JavaSample_52adb469",
+            "vmArgs": "-Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8",
+            "console": "integratedTerminal"
+        }
+    ]
+}
